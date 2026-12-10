@@ -4,7 +4,7 @@ class IterSbx < Formula
   desc "Sandboxed Lima VMs for AI coding agents"
   homepage "https://github.com/rayannelana14/iter-sbx"
   url "https://github.com/rayannelana14/iter-sbx/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "COLE_O_SHA256"
+  sha256 "d4b82c6d486a3d332d64450b6c22c0daef3699fc1974e838a918acb22c32c741"
   license "Apache-2.0"
 
   depends_on "lima"
